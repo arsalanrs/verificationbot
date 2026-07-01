@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=JetBrains+Mono:wght@500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --green-950: #0E2B1E;
+  --green-900: #123B28;
+  --gold-500: #C9A24B;
+  --gold-600: #B68F3C;
+  --cream-50: #FBF8F1;
+  --border: #E7E0CF;
+  --border-soft: #EFE9DA;
+  --ink-900: #1B1A16;
+  --ink-500: #827C6B;
+  --shadow-sm: 0 1px 2px rgba(27,26,22,0.04), 0 1px 1px rgba(27,26,22,0.03);
+  --shadow-md: 0 4px 14px rgba(27,26,22,0.06), 0 1px 3px rgba(27,26,22,0.04);
+  --shadow-xl: 0 24px 64px rgba(14,43,30,0.22);
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--cream-50);
+  color: var(--ink-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── pass/fail badge row ──────────────────────────────────────────────── */
+.check-pass  { background: #E9F4ED; color: #1F7A4D; }
+.check-fail  { background: #FCEEEC; color: #A33B2E; }
+.check-warn  { background: #FCF3E3; color: #96631A; }
+.check-skip  { background: #F0EDE8; color: #827C6B; }
+
+/* ─── verdict banners ──────────────────────────────────────────────────── */
+.verdict-eligible   { background: #E9F4ED; border-color: #9ECAB0; color: #1F7A4D; }
+.verdict-ineligible { background: #FCEEEC; border-color: #F5C4BB; color: #A33B2E; }
+.verdict-review     { background: #FCF3E3; border-color: #F0D49A; color: #96631A; }
